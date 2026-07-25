@@ -941,14 +941,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_Motor:TMC2208-LA"
+		(symbol "Driver_Motor:TMC2209-LA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -12.7 -26.67 0)
+				(at -11.684 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -957,8 +957,8 @@
 					)
 				)
 			)
-			(property "Value" "TMC2208-LA"
-				(at 7.62 -26.67 0)
+			(property "Value" "TMC2209-LA"
+				(at 13.208 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -967,19 +967,8 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
-				(at 0 -40.64 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2202_TMC2208_TMC2224_datasheet_rev1.13.pdf"
-				(at 0 -45.72 0)
+			(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias"
+				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -989,7 +978,29 @@
 					)
 				)
 			)
-			(property "Description" "Standalone driver for two-phase bipolar stepper motor, 2A, 4.75..36V, UART, internal FETs, VQFN-28"
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf"
+				(at 0 -29.972 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28"
+				(at 0 -32.004 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ADI-Trinamic Analog-Devices"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1000,7 +1011,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Standalone driver stepper motor"
+			(property "ki_fp_filters" "*VQFN*5x5mm*P0.5mm*EP3.7*3.7*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1011,21 +1022,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*QFN*5x5mm?P0.5mm?EP3.1*x3.1*mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TMC2208-LA_1_1"
+			(symbol "TMC2209-LA_0_1"
 				(rectangle
 					(start -12.7 25.4)
-					(end 12.7 -25.4)
+					(end 12.7 -22.86)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1034,8 +1034,10 @@
 						(type background)
 					)
 				)
+			)
+			(symbol "TMC2209-LA_1_1"
 				(pin output line
-					(at 15.24 22.86 180)
+					(at 15.24 -10.16 180)
 					(length 2.54)
 					(name "OB2"
 						(effects
@@ -1053,7 +1055,7 @@
 					)
 				)
 				(pin input line
-					(at -15.24 -10.16 0)
+					(at -15.24 -7.62 0)
 					(length 2.54)
 					(name "~{EN}"
 						(effects
@@ -1071,7 +1073,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -27.94 90)
+					(at 0 -25.4 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -1088,8 +1090,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -15.24 10.16 0)
+				(pin input line
+					(at 15.24 10.16 180)
 					(length 2.54)
 					(name "CPO"
 						(effects
@@ -1106,8 +1108,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -15.24 7.62 0)
+				(pin input line
+					(at 15.24 5.08 180)
 					(length 2.54)
 					(name "CPI"
 						(effects
@@ -1124,8 +1126,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -15.24 22.86 0)
+				(pin output line
+					(at 5.08 27.94 270)
 					(length 2.54)
 					(name "VCP"
 						(effects
@@ -1142,11 +1144,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 12.7 -5.08 180)
+				(pin input line
+					(at -15.24 -2.54 0)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+					(name "SPREAD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1162,7 +1163,7 @@
 					)
 				)
 				(pin power_out line
-					(at 15.24 5.08 180)
+					(at 15.24 20.32 180)
 					(length 2.54)
 					(name "5VOUT"
 						(effects
@@ -1180,9 +1181,9 @@
 					)
 				)
 				(pin input line
-					(at -15.24 20.32 0)
+					(at -15.24 2.54 0)
 					(length 2.54)
-					(name "MS1"
+					(name "MS1/AD0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1198,9 +1199,9 @@
 					)
 				)
 				(pin input line
-					(at -15.24 17.78 0)
+					(at -15.24 0 0)
 					(length 2.54)
-					(name "MS2"
+					(name "MS2/AD1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1252,7 +1253,7 @@
 					)
 				)
 				(pin input line
-					(at -15.24 5.08 0)
+					(at -15.24 12.7 0)
 					(length 2.54)
 					(name "CLK"
 						(effects
@@ -1270,7 +1271,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -15.24 15.24 0)
+					(at -15.24 7.62 0)
 					(length 2.54)
 					(name "~{PD}/UART"
 						(effects
@@ -1306,7 +1307,7 @@
 					)
 				)
 				(pin input line
-					(at -15.24 -2.54 0)
+					(at -15.24 20.32 0)
 					(length 2.54)
 					(name "STEP"
 						(effects
@@ -1323,8 +1324,8 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 -20.32 0)
+				(pin passive line
+					(at 15.24 15.24 180)
 					(length 2.54)
 					(name "VREF"
 						(effects
@@ -1342,7 +1343,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -27.94 90)
+					(at 0 -25.4 90)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -1361,7 +1362,7 @@
 					)
 				)
 				(pin input line
-					(at -15.24 -5.08 0)
+					(at -15.24 17.78 0)
 					(length 2.54)
 					(name "DIR"
 						(effects
@@ -1378,11 +1379,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 12.7 -2.54 180)
+				(pin input line
+					(at -15.24 -10.16 0)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+					(name "STDBY"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1398,7 +1398,7 @@
 					)
 				)
 				(pin output line
-					(at 15.24 12.7 180)
+					(at 15.24 -2.54 180)
 					(length 2.54)
 					(name "OA2"
 						(effects
@@ -1433,8 +1433,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 15.24 -20.32 180)
+				(pin input line
+					(at 15.24 -15.24 180)
 					(length 2.54)
 					(name "BRA"
 						(effects
@@ -1452,7 +1452,7 @@
 					)
 				)
 				(pin output line
-					(at 15.24 10.16 180)
+					(at 15.24 0 180)
 					(length 2.54)
 					(name "OA1"
 						(effects
@@ -1469,10 +1469,9 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 12.7 0 180)
+				(pin passive line
+					(at 2.54 -25.4 90)
 					(length 2.54)
-					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -1489,7 +1488,7 @@
 					)
 				)
 				(pin output line
-					(at 15.24 20.32 180)
+					(at 15.24 -7.62 180)
 					(length 2.54)
 					(name "OB1"
 						(effects
@@ -1506,7 +1505,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 15.24 -17.78 180)
 					(length 2.54)
 					(name "BRB"
@@ -1544,7 +1543,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -27.94 90)
+					(at 0 -25.4 90)
 					(length 2.54)
 					(hide yes)
 					(name "GND"
@@ -1960,60 +1959,88 @@
 		)
 	)
 	(junction
-		(at 144.78 58.42)
+		(at 172.72 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "03aac556-e6dc-4905-ad81-c4e3b978a30a")
+		(uuid "1534b4f5-478e-489a-a31a-a89acacececb")
 	)
 	(junction
-		(at 144.78 46.99)
+		(at 114.3 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "083b5e1b-cd0d-4303-842e-e2bca19d21b4")
+		(uuid "1857313a-d247-482c-a01f-5632e3a17615")
 	)
 	(junction
-		(at 118.11 74.93)
+		(at 140.97 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "27de051f-f08c-457d-aaaf-59081e37c2ea")
+		(uuid "37643568-9956-4aaa-b28c-e04c96bd12fe")
 	)
 	(junction
-		(at 152.4 46.99)
+		(at 148.59 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7c9c884b-119c-40c2-8c10-1ea5684dfc44")
+		(uuid "47d0def2-a4b4-4632-a18a-34b10e9824f3")
 	)
 	(junction
-		(at 152.4 58.42)
+		(at 148.59 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7f5ed935-1cad-4b5b-995b-4175703ae1b9")
+		(uuid "96bd229b-5177-41b7-8c74-a3808aca2395")
 	)
 	(junction
-		(at 176.53 110.49)
+		(at 140.97 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dd9a40ec-490a-40b9-af6d-88a6cab3b5e1")
+		(uuid "99a63df9-557c-4c8d-91f2-a8eef271df06")
 	)
 	(junction
-		(at 144.78 35.56)
+		(at 138.43 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dfa4569d-5282-475c-8a15-13732e153e42")
+		(uuid "99e52389-b592-462f-96ac-ccff39e742f0")
 	)
 	(junction
-		(at 142.24 52.07)
+		(at 140.97 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ef52f40b-75f1-4832-a3f9-22f2be53741a")
+		(uuid "ffeb9e7e-4b57-4ece-84e2-24a4ebe8ebdf")
 	)
 	(no_connect
-		(at 129.54 107.95)
-		(uuid "b7b13652-812a-4661-aaf1-e514c945d0c6")
+		(at 143.51 119.38)
+		(uuid "1af1971f-c24c-4bbb-8ec6-200b51032fb2")
 	)
 	(no_connect
-		(at 129.54 110.49)
-		(uuid "c26904b9-5a9b-47ea-aa5b-555b68c76d6b")
+		(at 125.73 104.14)
+		(uuid "b6f38184-124f-4eb7-b21a-f7bbaabdb462")
+	)
+	(no_connect
+		(at 156.21 78.74)
+		(uuid "d1be9068-3bae-44b9-9121-3def4f94325c")
+	)
+	(no_connect
+		(at 125.73 111.76)
+		(uuid "e9762f2e-346e-4e5d-9048-a4a179349469")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 156.21 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022ae88a-f809-4ff5-b365-9843a55a34de")
+	)
+	(wire
+		(pts
+			(xy 138.43 54.61) (xy 138.43 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "082f4c7d-55b4-44c5-9f0e-7468a458be24")
 	)
 	(wire
 		(pts
@@ -2027,123 +2054,133 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 82.55) (xy 129.54 82.55)
+			(xy 156.21 96.52) (xy 161.29 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "103a5157-e938-4c0d-bb3d-5fa9b3118bf5")
+		(uuid "116217eb-f464-4521-aaae-68badb4e17b1")
 	)
 	(wire
 		(pts
-			(xy 134.62 52.07) (xy 134.62 58.42)
+			(xy 168.91 73.66) (xy 168.91 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17b95e98-1087-48a0-8b87-e226e2eadd38")
+		(uuid "13d96a1a-995f-4199-8ef0-ca254f2081b0")
 	)
 	(wire
 		(pts
-			(xy 125.73 85.09) (xy 129.54 85.09)
+			(xy 156.21 109.22) (xy 158.75 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "18d91f19-bbe9-442d-9528-85d33aba1f7b")
+		(uuid "21fd058e-7629-486b-975a-6d6b426c384e")
 	)
 	(wire
 		(pts
-			(xy 165.1 67.31) (xy 160.02 67.31)
+			(xy 140.97 53.34) (xy 140.97 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19f34092-0630-43ce-89f4-a10b680313f6")
+		(uuid "264540c4-e409-4c6c-9bc4-784fac6b7189")
 	)
 	(wire
 		(pts
-			(xy 114.3 74.93) (xy 118.11 74.93)
+			(xy 167.64 83.82) (xy 167.64 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2ac9a328-c539-43d8-b9fe-5270b68fe2a1")
+		(uuid "27554ea5-6557-477c-839b-f389e248eb61")
 	)
 	(wire
 		(pts
-			(xy 144.78 35.56) (xy 144.78 46.99)
+			(xy 140.97 41.91) (xy 140.97 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "378ba14b-71aa-4af0-90d8-bff6eb62f3b3")
+		(uuid "2918615d-3490-4e5a-bc07-989632aa5915")
 	)
 	(wire
 		(pts
-			(xy 165.1 77.47) (xy 165.1 80.01)
+			(xy 121.92 81.28) (xy 125.73 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "37a42b78-5f80-4dc4-a5a4-7edd7f41c855")
+		(uuid "321b45bc-7690-45e7-8b8e-dd806b1b177f")
 	)
 	(wire
 		(pts
-			(xy 118.11 74.93) (xy 129.54 74.93)
+			(xy 158.75 100.33) (xy 161.29 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "38c9af29-976f-49a9-9ecb-a6524e74bdc3")
+		(uuid "3226c6c0-5057-480c-91b9-206546330e1e")
 	)
 	(wire
 		(pts
-			(xy 137.16 33.02) (xy 137.16 35.56)
+			(xy 156.21 54.61) (xy 156.21 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43808252-5229-4743-bef6-67b2cf76d3d6")
+		(uuid "34368099-37b5-4319-860b-8245fde79a3b")
 	)
 	(wire
 		(pts
-			(xy 160.02 69.85) (xy 162.56 69.85)
+			(xy 110.49 86.36) (xy 114.3 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45937101-f169-43fd-9712-47af1ac15661")
+		(uuid "385ab1e8-e0bb-41cb-a9c7-6602109120e6")
 	)
 	(wire
 		(pts
-			(xy 160.02 110.49) (xy 162.56 110.49)
+			(xy 156.21 53.34) (xy 148.59 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4798e9f9-d952-4013-b830-838076206600")
+		(uuid "4359c81f-595a-453a-be8a-1a5d11cf3c72")
 	)
 	(wire
 		(pts
-			(xy 160.02 85.09) (xy 162.56 85.09)
+			(xy 166.37 111.76) (xy 172.72 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "50536257-8005-4148-9a62-8b6fb49c806e")
+		(uuid "47222759-79dd-41bd-9518-75519aad5fae")
+	)
+	(wire
+		(pts
+			(xy 161.29 97.79) (xy 158.75 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f502651-31e8-411a-a7d7-4b7f159719c4")
 	)
 	(wire
 		(pts
@@ -2157,253 +2194,243 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 74.93) (xy 106.68 74.93)
+			(xy 133.35 30.48) (xy 140.97 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "54b8e2b2-37eb-4190-b1da-f904c7531fc5")
+		(uuid "51ffe92b-e42f-431f-8441-c008dee4df37")
 	)
 	(wire
 		(pts
-			(xy 105.41 77.47) (xy 118.11 77.47)
+			(xy 116.84 96.52) (xy 125.73 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5a5eff15-4834-42d6-981b-edb2701f65d1")
+		(uuid "5ce5be2e-d24d-4d92-84ac-2832b4a58453")
 	)
 	(wire
 		(pts
-			(xy 162.56 74.93) (xy 162.56 77.47)
+			(xy 111.76 91.44) (xy 125.73 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6653df8d-75a4-4a4b-8ee8-e229b6c2144f")
+		(uuid "5fc30668-4c6c-4d9a-a34f-bfe0a1816910")
 	)
 	(wire
 		(pts
-			(xy 165.1 72.39) (xy 162.56 72.39)
+			(xy 130.81 57.15) (xy 130.81 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b07f9bd-0e75-4c32-8d5a-64b4c0d3c3f4")
+		(uuid "67461277-fc37-4dc4-9914-c18cea5d1caa")
 	)
 	(wire
 		(pts
-			(xy 160.02 107.95) (xy 162.56 107.95)
+			(xy 111.76 93.98) (xy 125.73 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c48016d-9d8d-476c-aeaf-3e3ab8309b16")
+		(uuid "68562963-4d5b-47ec-9bc0-43adfc6d274c")
 	)
 	(wire
 		(pts
-			(xy 142.24 49.53) (xy 142.24 52.07)
+			(xy 138.43 57.15) (xy 138.43 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "741b46ea-b72e-41ed-99e9-590e9988c103")
+		(uuid "6c08a472-5905-44c3-885a-213fcf58be3b")
 	)
 	(wire
 		(pts
-			(xy 137.16 35.56) (xy 144.78 35.56)
+			(xy 121.92 82.55) (xy 121.92 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7bc984b6-08fa-4e4f-9fd0-28aa3be42128")
+		(uuid "751175ba-51a9-4e10-ba96-b60c2b395a4b")
 	)
 	(wire
 		(pts
-			(xy 116.84 67.31) (xy 119.38 67.31)
+			(xy 156.21 101.6) (xy 158.75 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7dd3960a-addd-4a03-ac0e-25e161bcaaeb")
+		(uuid "7733af98-85cd-4f29-94dd-e748904e7a16")
 	)
 	(wire
 		(pts
-			(xy 144.78 46.99) (xy 144.78 58.42)
+			(xy 140.97 30.48) (xy 140.97 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "82da860a-609b-49ce-a054-e117a2a0823d")
+		(uuid "7d128264-30f5-48a9-87bb-db555aa07762")
 	)
 	(wire
 		(pts
-			(xy 160.02 80.01) (xy 165.1 80.01)
+			(xy 101.6 86.36) (xy 102.87 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "84979301-2a96-4321-b9c3-0f450ad5c5d7")
+		(uuid "7ddf8393-5d69-43d2-b671-c80e9be69fae")
 	)
 	(wire
 		(pts
-			(xy 118.11 77.47) (xy 118.11 74.93)
+			(xy 158.75 100.33) (xy 158.75 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "863d7da7-457d-4bea-bf84-d4a41079f5f0")
+		(uuid "7f2fc9be-4ef7-43ed-ae85-3c8574707624")
 	)
 	(wire
 		(pts
-			(xy 165.1 69.85) (xy 165.1 67.31)
+			(xy 114.3 88.9) (xy 114.3 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d812ec5-6178-4133-a45d-dbec1c6b3b7d")
+		(uuid "859409b4-7aba-4dd9-830f-f519a93ca399")
 	)
 	(wire
 		(pts
-			(xy 152.4 35.56) (xy 152.4 46.99)
+			(xy 148.59 30.48) (xy 148.59 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ff82806-5c9e-4141-b53c-a2a526e67560")
+		(uuid "8661632e-1b0b-45ba-8fd7-fb4cf0957fdf")
 	)
 	(wire
 		(pts
-			(xy 176.53 107.95) (xy 176.53 110.49)
+			(xy 156.21 111.76) (xy 158.75 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "90627938-9aaa-4c7d-87dc-d61d244848a2")
+		(uuid "8fd7e67e-bd7e-4b82-a7d5-303fc997efe1")
 	)
 	(wire
 		(pts
-			(xy 142.24 52.07) (xy 142.24 62.23)
+			(xy 160.02 83.82) (xy 156.21 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a7d2a0e-095e-4c3a-bd52-cc8c7d10c226")
+		(uuid "8ff1721d-067a-4c95-9fb8-409dfa971f8b")
 	)
 	(wire
 		(pts
-			(xy 170.18 85.09) (xy 172.72 85.09)
+			(xy 172.72 109.22) (xy 172.72 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c927e6d-09cd-4b41-bf0f-aad12acf14d6")
+		(uuid "9393aaff-c99a-46e0-b4cd-5c96648dccf3")
 	)
 	(wire
 		(pts
-			(xy 152.4 58.42) (xy 156.21 58.42)
+			(xy 166.37 109.22) (xy 172.72 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3edbe74-23a7-436e-88d6-fe244ac0626d")
+		(uuid "9b726646-61db-4ff6-92bf-409c5e0a6b05")
 	)
 	(wire
 		(pts
-			(xy 144.78 58.42) (xy 144.78 62.23)
+			(xy 156.21 73.66) (xy 158.75 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a6d282f7-a38f-4693-a615-e3330b377bc0")
+		(uuid "a04866a9-2ef3-41d3-affd-4d284bef9db9")
 	)
 	(wire
 		(pts
-			(xy 165.1 74.93) (xy 162.56 74.93)
+			(xy 133.35 27.94) (xy 133.35 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ac7427bb-d193-494d-888b-84115fe300fd")
+		(uuid "a5afd48c-b8b5-4308-9ec0-21a633f314d7")
 	)
 	(wire
 		(pts
-			(xy 125.73 80.01) (xy 129.54 80.01)
+			(xy 158.75 93.98) (xy 156.21 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b2aa5b84-6d6e-4f58-a0f1-ca899f429821")
+		(uuid "a6c0f9c9-132a-4e8e-ba52-0abab4463f5c")
 	)
 	(wire
 		(pts
-			(xy 118.11 80.01) (xy 118.11 82.55)
+			(xy 161.29 102.87) (xy 158.75 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4724595-6939-4adb-9dc8-5b99cc8ce900")
+		(uuid "aa3f3070-989b-4ae9-9947-dd000eb4f6b3")
 	)
 	(wire
 		(pts
-			(xy 152.4 46.99) (xy 152.4 58.42)
+			(xy 101.6 88.9) (xy 114.3 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c727a406-a072-48cf-ae2c-c306404d5e4b")
+		(uuid "ad0a3fdf-f863-4393-914a-da04aac41b10")
 	)
 	(wire
 		(pts
-			(xy 162.56 72.39) (xy 162.56 69.85)
+			(xy 146.05 63.5) (xy 146.05 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cae4e68d-1441-42e8-98f0-cf0de720e5bb")
+		(uuid "c16a936c-2365-4475-a4a6-94cba1fc33ad")
 	)
 	(wire
 		(pts
-			(xy 170.18 107.95) (xy 176.53 107.95)
+			(xy 161.29 96.52) (xy 161.29 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb0f2d8f-473b-4840-9787-76f886474600")
-	)
-	(wire
-		(pts
-			(xy 170.18 110.49) (xy 176.53 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf6de0c4-64a3-45ae-823d-b32168fdb420")
+		(uuid "cbea5ead-0ca1-49dc-ab7a-b1bf58a1496c")
 	)
 	(wire
 		(pts
@@ -2417,53 +2444,73 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 77.47) (xy 160.02 77.47)
+			(xy 114.3 86.36) (xy 125.73 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1cb5eb7-04be-4799-ae4b-0e029c466493")
+		(uuid "d0ac4e4f-bae9-4c05-aa30-610f5b9ab052")
 	)
 	(wire
 		(pts
-			(xy 116.84 72.39) (xy 129.54 72.39)
+			(xy 172.72 111.76) (xy 172.72 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d43dbdf5-e63f-48f2-b9fd-3dabd0c4755f")
+		(uuid "d35a634d-5e99-4e41-aa83-c4100146a68d")
 	)
 	(wire
 		(pts
-			(xy 176.53 110.49) (xy 176.53 113.03)
+			(xy 148.59 41.91) (xy 148.59 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eea269aa-8afd-4958-b0b2-92f02792a11e")
+		(uuid "daa3fab4-95a2-4a7a-b380-eff2711c1d88")
 	)
 	(wire
 		(pts
-			(xy 172.72 85.09) (xy 172.72 87.63)
+			(xy 116.84 99.06) (xy 116.84 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0a63e2f-30fc-4835-a66d-a42344beb00a")
+		(uuid "e300798c-0ab7-4a2e-aa9b-9af4a09b06cf")
 	)
 	(wire
 		(pts
-			(xy 127 67.31) (xy 129.54 67.31)
+			(xy 156.21 104.14) (xy 158.75 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f9b24d26-0e03-4e2e-9190-954989438daf")
+		(uuid "ea197978-33d5-40eb-84c7-b151b099d123")
+	)
+	(wire
+		(pts
+			(xy 158.75 93.98) (xy 158.75 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea664c91-6f7d-4e1c-94e3-ffcad9c1b9bf")
+	)
+	(wire
+		(pts
+			(xy 166.37 73.66) (xy 168.91 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec29a7be-452f-4847-bac9-8cb7e41e60b9")
 	)
 	(wire
 		(pts
@@ -2477,99 +2524,99 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 69.85) (xy 129.54 69.85)
+			(xy 158.75 102.87) (xy 158.75 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fc2ad101-7ece-4bae-a5d8-f871eb814427")
+		(uuid "fac1eb56-4ae3-4a74-a795-2b4e06219978")
 	)
-	(label "PA5"
-		(at 3.9493 4.6357 180)
+	(label "BRB"
+		(at 156.21 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "2097ba48-ccc4-45fd-9317-d63c68014d14")
+		(uuid "2f5e9f7e-499d-429c-8cb4-173273d9f5ef")
 	)
-	(label "PA4"
-		(at 3.9493 2.0957 180)
+	(label "BRA"
+		(at 156.21 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "39f6098d-1069-4a9a-b69b-3fd87e6c1223")
-	)
-	(hierarchical_label "MS2"
-		(shape input)
-		(at 116.84 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1561d745-43c7-4741-b1ee-10975bcbd64d")
-	)
-	(hierarchical_label "ENN"
-		(shape input)
-		(at 129.54 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2323bf8d-e8e1-4b67-9328-0ff70b1d3224")
-	)
-	(hierarchical_label "STEP"
-		(shape input)
-		(at 129.54 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "282a4456-d453-4c40-9081-d532dc70b535")
+		(uuid "ccdc32b2-0069-44ca-975c-a399b2a2f5ce")
 	)
 	(hierarchical_label "DIR"
 		(shape input)
-		(at 129.54 95.25 180)
+		(at 125.73 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "631852ac-9fdb-4138-a753-92e1ea520dba")
+		(uuid "1eddaec3-137a-46a5-90d9-6af5b46f5ab0")
+	)
+	(hierarchical_label "MS2"
+		(shape input)
+		(at 111.76 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25afe601-5d9b-4da0-addf-27c88dae2bd3")
+	)
+	(hierarchical_label "TX"
+		(shape input)
+		(at 101.6 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f29dd00-a5d6-4e96-87aa-9006a6e7865e")
 	)
 	(hierarchical_label "MS1"
 		(shape input)
-		(at 116.84 69.85 180)
+		(at 111.76 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "7c4c2149-f869-4118-9f12-4d6055f5cb64")
+		(uuid "9159dcbe-4d75-4559-b3ee-1664ab5ce00b")
 	)
-	(hierarchical_label "VM"
+	(hierarchical_label "RX"
 		(shape input)
-		(at 116.84 67.31 180)
+		(at 101.6 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a6483a7a-e814-4c7c-984c-2b61db088593")
+		(uuid "983db190-7d87-472a-97ee-65e66e95cf72")
+	)
+	(hierarchical_label "DIAG"
+		(shape input)
+		(at 125.73 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a48b93c3-d315-48c7-ae17-5a51694c1d71")
 	)
 	(hierarchical_label "DIAG"
 		(shape input)
@@ -2582,42 +2629,42 @@
 		)
 		(uuid "a913104a-a767-4a68-8ded-6d257374cafe")
 	)
-	(hierarchical_label "TX"
+	(hierarchical_label "VM"
 		(shape input)
-		(at 105.41 74.93 180)
+		(at 153.67 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "d53208ca-9e71-419e-83a9-956694a67be3")
+		(uuid "d84cbb42-f3ca-4a95-9d8e-a667f03ba020")
 	)
-	(hierarchical_label "RX"
+	(hierarchical_label "STEP"
 		(shape input)
-		(at 105.41 77.47 180)
+		(at 125.73 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "e61ff823-c9c3-40b4-b7dd-a5130394ced7")
+		(uuid "e90e4b8f-4cbf-4c4f-aac7-26f6c27e97ea")
 	)
-	(hierarchical_label "DIAG"
+	(hierarchical_label "ENN"
 		(shape input)
-		(at 129.54 105.41 180)
+		(at 125.73 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "eb33fd7a-a4cd-482e-b9de-f968681b2b18")
+		(uuid "f04094b9-8a58-4e5e-8f3b-0680636e676e")
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 137.16 33.02 0)
+		(lib_id "Device:C")
+		(at 149.86 63.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2626,9 +2673,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "05d93579-ff30-491c-afd8-d82cb21617a0")
-		(property "Reference" "#PWR07"
-			(at 137.16 36.83 0)
+		(uuid "00003844-30ae-4daf-8dd8-d7e73efabe1b")
+		(property "Reference" "C2"
+			(at 149.86 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 149.86 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 153.67 62.5348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2638,18 +2705,8 @@
 				)
 			)
 		)
-		(property "Value" "+24V"
-			(at 137.16 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 33.02 0)
+		(property "Datasheet" "https://www.kemet.com/content/dam/kemet/lightning/documents/CDE/KEM_C1002_X7R_SMD.pdf"
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2659,8 +2716,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 137.16 33.02 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2670,8 +2727,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 137.16 33.02 0)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2681,73 +2738,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "dd5232f4-d194-47d0-b827-0ef16aea1aa5")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0fc4a2be-9ced-424a-8c80-5588bc61e332")
-		(property "Reference" "R4"
-			(at 166.37 113.538 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R_SENSE_A"
-			(at 166.37 116.078 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 166.37 112.268 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 110.49 0)
+		(property "Manufacturer" "KEMET"
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2758,15 +2750,535 @@
 			)
 		)
 		(pin "2"
-			(uuid "3e7f3abd-6c4d-43f7-82b4-405651c3aeff")
+			(uuid "20c4c8cc-07bd-4bfb-9489-87255aafccb5")
 		)
 		(pin "1"
-			(uuid "0746523f-1d86-4378-a471-0df717e4479e")
+			(uuid "e26271ad-6892-443c-891b-d7ae08e0539d")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "R4")
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 140.97 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e3fe6a3-592e-4f29-a44d-51b6517ae974")
+		(property "Reference" "#PWR05"
+			(at 140.97 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 140.97 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1defcbee-9145-44ca-9984-25d4efea8a64")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 106.68 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "175001c0-3e28-44ba-9b88-b90001501a67")
+		(property "Reference" "R1"
+			(at 106.68 81.534 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 106.68 84.074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 106.68 88.138 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYU-RC_Group_51_RoHS_L_12.pdf"
+			(at 106.68 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 106.68 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 106.68 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 106.68 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c402f34-c7ae-4f1d-b4b3-ee7db97e60ff")
+		)
+		(pin "2"
+			(uuid "b76d6daf-fe46-4c9f-9b7b-9ed6319ae112")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_Motor:TMC2209-LA")
+		(at 140.97 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d6fe60d-addc-464b-80ae-49b9eecb61ef")
+		(property "Reference" "U5"
+			(at 145.6533 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TMC2209-LA"
+			(at 145.6533 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias"
+			(at 140.97 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2209_datasheet_rev1.09.pdf"
+			(at 140.97 123.952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28"
+			(at 140.97 125.984 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TMC2209-LA-T"
+			(at 140.97 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 140.97 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e285c99f-6f85-43fb-ab92-1bf0518c7cdc")
+		)
+		(pin "29"
+			(uuid "f7d8b52d-cfcf-4193-8524-72d72314b10c")
+		)
+		(pin "22"
+			(uuid "df6bcf02-c9c3-4fad-a027-c1c6a6b142f3")
+		)
+		(pin "28"
+			(uuid "db85987e-90e9-4df2-acf2-c442a8a67960")
+		)
+		(pin "10"
+			(uuid "4850ad4c-f0c4-4a53-a6e4-bd3cc4822b49")
+		)
+		(pin "9"
+			(uuid "8b06a436-117c-4291-9599-d54b38753d74")
+		)
+		(pin "11"
+			(uuid "d74b340d-77d9-4af3-b1c0-fd1843c52147")
+		)
+		(pin "12"
+			(uuid "44ab0b40-b309-4cd4-8e47-efaecb591ede")
+		)
+		(pin "8"
+			(uuid "d47d1347-f6ae-43ba-98ee-f5154bd21a33")
+		)
+		(pin "6"
+			(uuid "671ca096-8bdd-4070-a62c-1d86d5f6c759")
+		)
+		(pin "7"
+			(uuid "18262126-80a0-42c9-9bab-ab5129ec4726")
+		)
+		(pin "1"
+			(uuid "12e7bfc9-0c31-4702-b743-b408c937b49b")
+		)
+		(pin "17"
+			(uuid "7364822a-0a0f-4e71-bba7-d900f962f53c")
+		)
+		(pin "18"
+			(uuid "ba1364f6-f2df-4aa1-818b-6979c46dd07d")
+		)
+		(pin "20"
+			(uuid "46f5fe58-a538-4665-b12b-663b8a64fed3")
+		)
+		(pin "19"
+			(uuid "43d7e782-722a-4ea1-a824-93abf5c48716")
+		)
+		(pin "16"
+			(uuid "46af3198-95ae-44b5-9e4a-dbf6980ef902")
+		)
+		(pin "21"
+			(uuid "501f7f45-99d2-4386-98f7-8f1e00e88225")
+		)
+		(pin "4"
+			(uuid "464aa260-8059-4b78-bfd9-06f85ec3ddc0")
+		)
+		(pin "3"
+			(uuid "5c90107f-2085-42a7-adf7-736c31cb9de0")
+		)
+		(pin "2"
+			(uuid "3a168ed3-ccf9-4fe2-a85e-735b214a756d")
+		)
+		(pin "13"
+			(uuid "8fe8cbf9-951a-4d8c-b472-2429159e1831")
+		)
+		(pin "15"
+			(uuid "a8a109ab-f41c-4ea9-90f5-919430dcca58")
+		)
+		(pin "14"
+			(uuid "f23a8b4b-522a-4930-bd2a-e0294bc8952d")
+		)
+		(pin "27"
+			(uuid "11708bf0-cdd4-4fea-afac-3c64cb38daee")
+		)
+		(pin "23"
+			(uuid "554328d6-5590-4093-8f73-9469887f4a8b")
+		)
+		(pin "25"
+			(uuid "192b954f-3fd4-46df-a979-0c9bd74859de")
+		)
+		(pin "26"
+			(uuid "8aae7107-5aaf-4cf4-9fde-54af9bcb4219")
+		)
+		(pin "24"
+			(uuid "ab592be6-0a05-44ee-848f-cde590b43a85")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 130.81 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1db0c724-85e6-4c18-99f8-bada7be3f611")
+		(property "Reference" "#PWR08"
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "455eea8c-b978-40d7-a105-e9da13755148")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 156.21 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "252651ad-6638-49ea-9443-29b3c9a7c969")
+		(property "Reference" "#PWR06"
+			(at 156.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 156.21 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d780b323-97a4-47cf-aa6b-2c8b4491fc1b")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -2803,7 +3315,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 140.97 136.652 90)
 			(hide yes)
 			(show_name no)
@@ -2814,7 +3326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYU-RC_Group_51_RoHS_L_12.pdf"
 			(at 140.97 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2826,6 +3338,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 140.97 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07220RL"
+			(at 140.97 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 140.97 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2853,7 +3387,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 156.21 58.42 0)
+		(at 172.72 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2862,9 +3396,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "30d36940-c80e-452d-b240-efa7ac1adaf2")
-		(property "Reference" "#PWR06"
-			(at 156.21 64.77 0)
+		(uuid "2aa9e880-48a3-4e88-8698-c3dad5998726")
+		(property "Reference" "#PWR04"
+			(at 172.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +3409,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 156.21 63.5 0)
+			(at 172.72 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2885,7 +3419,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 58.42 0)
+			(at 172.72 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2896,7 +3430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 58.42 0)
+			(at 172.72 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2907,7 +3441,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.21 58.42 0)
+			(at 172.72 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2918,416 +3452,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4b67041-cfd3-4ced-8b65-f197651936cb")
+			(uuid "3d08f124-fa4f-4ca4-927a-31879bc4a85c")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Driver_Motor:TMC2208-LA")
-		(at 144.78 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31df4a8f-69d7-4e32-ae51-65050c46c15a")
-		(property "Reference" "U1"
-			(at 146.9233 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TMC2208-LA"
-			(at 146.9233 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
-			(at 144.78 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2202_TMC2208_TMC2224_datasheet_rev1.13.pdf"
-			(at 144.78 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Standalone driver for two-phase bipolar stepper motor, 2A, 4.75..36V, UART, internal FETs, VQFN-28"
-			(at 144.78 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "16"
-			(uuid "2c893af1-7067-4b01-a917-fcfddbcea4c1")
-		)
-		(pin "19"
-			(uuid "e0cbed33-c35c-4ab1-bf09-d64adae500f4")
-		)
-		(pin "21"
-			(uuid "a191aa37-5d7b-42fc-ad92-76ea8c6ed2a5")
-		)
-		(pin "14"
-			(uuid "a1b2080a-1531-41bb-96e1-010f0a037bd0")
-		)
-		(pin "15"
-			(uuid "902f1b41-b0b3-4c39-b7b3-56ecf021ee77")
-		)
-		(pin "18"
-			(uuid "fd126744-a491-451a-85f7-f7d2288d04d6")
-		)
-		(pin "13"
-			(uuid "db7be2c3-aeea-4333-ab08-77ca2bd09a3f")
-		)
-		(pin "28"
-			(uuid "2fb8a058-c987-4215-ad87-4fff415fe96b")
-		)
-		(pin "9"
-			(uuid "48f6b8d7-ce15-4577-8e25-a92bc899ab0c")
-		)
-		(pin "7"
-			(uuid "31594bbb-0bec-406f-a1ea-8126f749f708")
-		)
-		(pin "2"
-			(uuid "36bc6029-79e4-4d37-b521-2b6131cdb98d")
-		)
-		(pin "10"
-			(uuid "09e67563-71da-4847-aa80-bcf0c2fa0533")
-		)
-		(pin "6"
-			(uuid "86f1ec97-4e16-4cde-b146-27c6dbbe9285")
-		)
-		(pin "8"
-			(uuid "41f1d967-c39a-4fbc-8fdb-7092d11b8101")
-		)
-		(pin "11"
-			(uuid "165c6b2b-5a5d-4862-9716-f5f60f7e32f1")
-		)
-		(pin "1"
-			(uuid "fb14f2cc-e13c-473f-9ad3-860454e28653")
-		)
-		(pin "12"
-			(uuid "c58667ee-b722-4b25-a6e8-be9884fbb4b2")
-		)
-		(pin "5"
-			(uuid "84341089-456d-4b16-a429-0eae465c6f1f")
-		)
-		(pin "3"
-			(uuid "dad0e506-f3b9-43bf-8848-06b08ea778be")
-		)
-		(pin "4"
-			(uuid "1ae69778-3b88-4dc4-8b13-e2de15fed946")
-		)
-		(pin "17"
-			(uuid "3b350fe3-cb35-4471-839b-e03fb173dfcc")
-		)
-		(pin "20"
-			(uuid "fdf9f333-0844-4fd1-871d-7cec5a676e8e")
-		)
-		(pin "23"
-			(uuid "9040ec69-175e-4cf9-b6f1-6c4409efd33e")
-		)
-		(pin "24"
-			(uuid "ead1ef49-5c16-4eea-b390-63c49af0e2f7")
-		)
-		(pin "25"
-			(uuid "4628fb96-7615-4403-aef2-d507b0cf8a4d")
-		)
-		(pin "22"
-			(uuid "be69e98d-119e-41a5-aa86-8fb034d54360")
-		)
-		(pin "26"
-			(uuid "bd2a4103-5881-4ecf-9f64-d4ef7415806c")
-		)
-		(pin "27"
-			(uuid "d6363803-bea9-4af5-b304-ef8e69022582")
-		)
-		(pin "29"
-			(uuid "7fc8bb14-39df-40e0-87d2-b33931323de8")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 121.92 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35b370be-63e9-49c9-86a8-66d3ac81f372")
-		(property "Reference" "C1"
-			(at 125.984 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22nF"
-			(at 120.65 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 79.0448 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 121.92 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59722ed5-72d5-4b43-9f92-6b095711f634")
-		)
-		(pin "2"
-			(uuid "69e44542-f39c-4f5d-921a-0562da932da1")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 123.19 67.31 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38c5f11f-a9c9-4bc3-ba8d-bbcf555afc85")
-		(property "Reference" "C2"
-			(at 123.19 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 123.19 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 66.3448 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 123.19 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d798fe67-e8a5-4fbd-bea3-08b402c1ac35")
-		)
-		(pin "1"
-			(uuid "ff147239-daed-4191-b5de-7a94da008eb1")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44c232f9-76ab-4446-8a39-d64b63621fe2")
-		(property "Reference" "R3"
-			(at 166.37 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R_SENSE_B"
-			(at 166.37 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 166.37 109.728 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "47810a27-2171-4324-a08d-ee4b7f189549")
-		)
-		(pin "1"
-			(uuid "64a25fe4-c7e9-479e-ac22-5e293cb33e49")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "R3")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3412,86 +3542,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 125.73 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "758642a7-6620-4fc7-89a5-c51fbf041adc")
-		(property "Reference" "#PWR01"
-			(at 125.73 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 125.73 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba0d0bee-cd4d-43b9-b3a4-01ad039094d4")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 148.59 58.42 90)
+		(at 144.78 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3499,9 +3551,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "806d5d23-f76b-4df4-8c9c-de76b6f936e8")
+		(uuid "4992c153-7384-454f-9ef6-90952f0101a1")
 		(property "Reference" "C4"
-			(at 148.59 52.324 90)
+			(at 144.78 47.244 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3511,7 +3563,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 148.59 54.864 90)
+			(at 144.78 49.784 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3520,8 +3572,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 152.4 57.4548 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 148.59 52.3748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,8 +3583,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 148.59 58.42 0)
+		(property "Datasheet" "https://www.kemet.com/content/dam/kemet/lightning/documents/CDE/KEM_C1002_X7R_SMD.pdf"
+			(at 144.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3543,7 +3595,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 148.59 58.42 0)
+			(at 144.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 144.78 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 144.78 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3554,10 +3628,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d870f35c-fe9f-4c8c-b213-230086b8853b")
+			(uuid "b5d292ce-56b5-4d0e-8477-74e94d0e0126")
 		)
 		(pin "1"
-			(uuid "7cb098f7-3322-41c4-aca6-d215985bc284")
+			(uuid "2d2bd6d8-13c2-4621-9ea8-0c62ad36af44")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -3569,165 +3643,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 110.49 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80ce1195-1b04-4211-980f-f06f36d4e5af")
-		(property "Reference" "R1"
-			(at 108.458 70.358 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1K"
-			(at 108.458 72.898 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 76.708 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 110.49 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed313041-670b-40fc-acef-b9eccd04a2ab")
-		)
-		(pin "2"
-			(uuid "c44a4fd6-ef0f-4845-87b2-e02a4c09a1bb")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 144.78 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8195b688-678e-49e2-83fd-31c17513a673")
-		(property "Reference" "#PWR05"
-			(at 144.78 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 144.78 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fde84e37-7782-4b8a-9d35-6dd4b56b422d")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 166.37 85.09 270)
+		(at 162.56 73.66 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3735,9 +3652,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "89a1e68b-42b4-4761-b42e-23f25427e092")
+		(uuid "4c688d28-7986-481c-9f9e-2e6c4e99d3fa")
 		(property "Reference" "C3"
-			(at 166.37 88.9 90)
+			(at 162.56 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3747,7 +3664,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 166.37 91.44 90)
+			(at 162.56 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3756,8 +3673,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 162.56 86.0552 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 158.75 74.6252 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3767,8 +3684,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 166.37 85.09 0)
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71E225KE43-01A.pdf"
+			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3779,7 +3696,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 166.37 85.09 0)
+			(at 162.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188Z71E225KE43D"
+			(at 162.56 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3790,10 +3729,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8387dee2-b0a1-449f-ad71-6e844d4f3cf0")
+			(uuid "14926119-3c58-4620-adb4-9616dfb69f2b")
 		)
 		(pin "2"
-			(uuid "517c3de0-538f-4a7e-a2e7-9c2bf32578a3")
+			(uuid "b1857a8d-a863-44ce-b734-c236750fcc99")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -3806,86 +3745,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 138.43 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9dd8c029-d8c5-463d-b060-a85881abecf3")
-		(property "Reference" "C7"
-			(at 138.43 55.372 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 138.43 57.912 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 142.24 51.1048 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 138.43 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8abca44f-38fb-49c5-99c8-ad6d75c0f8fa")
-		)
-		(pin "2"
-			(uuid "8d8eb9ad-00bc-4e76-a3b5-f6818ae5f3c6")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 170.18 74.93 180)
+		(at 144.78 41.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3894,175 +3754,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a9b3edf6-8608-4d30-a0a2-195b2978c57b")
-		(property "Reference" "J1"
-			(at 171.45 72.3899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 171.45 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal"
-			(at 170.18 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 170.18 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a8d31937-ed6e-4d63-9c19-5e6be814df5d")
-		)
-		(pin "4"
-			(uuid "aaf04d8e-0afb-4b80-a666-28fcfc067602")
-		)
-		(pin "1"
-			(uuid "e9ee2de8-70ab-4691-9575-c365bc8a60cd")
-		)
-		(pin "3"
-			(uuid "8673ad3d-397a-43ca-b6c3-bb05a9d87fec")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 176.53 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3c7bd09-add5-4369-bf77-49eceec2ce67")
-		(property "Reference" "#PWR04"
-			(at 176.53 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 176.53 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 176.53 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 176.53 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 176.53 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07c11d15-707d-4817-92db-ba050e7628f4")
-		)
-		(instances
-			(project "Stepper-Motor-Driver-CAN"
-				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 148.59 46.99 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8783c0c-3dd3-414f-803d-e44d6900d1ee")
+		(uuid "4d3c3ac4-c9f2-4eac-96e5-b1bd485c4537")
 		(property "Reference" "C5"
-			(at 148.59 39.37 90)
+			(at 144.78 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4072,7 +3766,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 148.59 41.91 90)
+			(at 144.78 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4081,8 +3775,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 152.4 46.0248 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 148.59 40.9448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4092,8 +3786,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 148.59 46.99 0)
+		(property "Datasheet" "https://www.kemet.com/content/dam/kemet/lightning/documents/CDE/KEM_C1002_X7R_SMD.pdf"
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4104,7 +3798,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 148.59 46.99 0)
+			(at 144.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 144.78 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 144.78 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4115,10 +3831,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "84d61103-b3cf-4a7a-8ade-13be2cf90bcd")
+			(uuid "6942537e-45f3-4df2-b818-a388afaaa21b")
 		)
 		(pin "1"
-			(uuid "fee3868c-f3f7-450d-92b4-0d621a862e86")
+			(uuid "72bcfa04-5a2d-46c2-9388-4fa071b89f03")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -4131,7 +3847,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 142.24 49.53 0)
+		(at 138.43 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4139,9 +3855,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ba42eb68-e14e-400c-b3fd-22b653f1b309")
+		(uuid "598a2a2b-a935-4eeb-af2f-8c24a27c4585")
 		(property "Reference" "#PWR09"
-			(at 142.24 53.34 0)
+			(at 138.43 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4152,7 +3868,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 140.462 44.704 0)
+			(at 136.652 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4162,7 +3878,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 49.53 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4173,7 +3889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 49.53 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +3900,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 142.24 49.53 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +3911,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c2ed6c23-359b-4b25-99d0-388685d8c262")
+			(uuid "bb5117b7-1b2e-4662-8ce7-707207ab95c6")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -4207,8 +3923,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 134.62 58.42 0)
+		(lib_id "power:+24V")
+		(at 133.35 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4217,9 +3933,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cb5b554b-9e24-44b5-bab7-7aa415769c79")
-		(property "Reference" "#PWR08"
-			(at 134.62 64.77 0)
+		(uuid "5c049e7d-de7a-42a4-bd88-bdcdee8c2a21")
+		(property "Reference" "#PWR07"
+			(at 133.35 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4229,8 +3945,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 134.62 63.5 0)
+		(property "Value" "+24V"
+			(at 133.35 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4240,7 +3956,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 58.42 0)
+			(at 133.35 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4251,7 +3967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 58.42 0)
+			(at 133.35 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,8 +3977,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 58.42 0)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 133.35 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4273,12 +3989,686 @@
 			)
 		)
 		(pin "1"
-			(uuid "45b7303b-2a96-46d9-88c9-dc6987e1e39c")
+			(uuid "fe39ebb5-b2a3-4123-ae21-4215d59539cc")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR08")
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 144.78 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67cbc9c8-9358-41c3-baa4-cf981152039b")
+		(property "Reference" "C6"
+			(at 143.891 22.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 143.891 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 148.59 29.5148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL32B106KBJNNWE_Spec.pdf"
+			(at 144.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 144.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B106KBJNNWE"
+			(at 144.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 144.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "742e80d7-2c50-4a84-b45d-02e332efb91f")
+		)
+		(pin "1"
+			(uuid "b89e3d8f-b575-4677-a60f-9cfa7ab597d6")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 134.62 57.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d99945b-6b6d-467c-a457-85a54014813f")
+		(property "Reference" "C7"
+			(at 134.62 60.452 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 134.62 62.992 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 138.43 56.1848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.kemet.com/content/dam/kemet/lightning/documents/CDE/KEM_C1002_X7R_SMD.pdf"
+			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ed84958-0d0d-4892-9f90-8aa7744f3be3")
+		)
+		(pin "2"
+			(uuid "f20dfb84-c440-4d91-bb40-6b8a3e4668c4")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 166.37 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f397f7b-7c6e-407c-9538-4e43d6ad4108")
+		(property "Reference" "J1"
+			(at 167.64 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 167.64 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal"
+			(at 166.37 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 166.37 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a0201dfc-45f8-4bb9-aaac-7a9d4393c1de")
+		)
+		(pin "4"
+			(uuid "f50492bd-d6f0-4eb5-82fc-41d7f933b8d6")
+		)
+		(pin "1"
+			(uuid "587fa7a2-e2ec-4424-9d26-a9e7826e1614")
+		)
+		(pin "3"
+			(uuid "811bac58-0e36-4af0-b726-400115d0ce6b")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78145ddf-7f14-4ab4-b0cd-57adeb9257a1")
+		(property "Reference" "#PWR030"
+			(at 121.92 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.364 84.582 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4e4afb4-f5ec-431c-865b-344d7e3739a0")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 162.56 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90e7ebad-e51a-4fe5-bdd2-37f5394bdf3a")
+		(property "Reference" "R3"
+			(at 162.306 104.902 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ".1 R_SENSE"
+			(at 162.56 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 162.56 110.998 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CRM0805_1206_2010.pdf"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRM1206-FX-R100ELF"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "88f4697c-d71a-4a66-bb43-b967504cf525")
+		)
+		(pin "1"
+			(uuid "d881d67b-7cf0-41de-bbe9-58c60b6cd94b")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 163.83 83.82 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd904451-14c7-4003-813e-76b176269e00")
+		(property "Reference" "C1"
+			(at 159.766 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22nF"
+			(at 165.1 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 160.02 82.8548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL10B223KB8NNNC_Spec.pdf"
+			(at 163.83 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 163.83 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B223KB8NNNC"
+			(at 163.83 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 163.83 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f965977-57d1-4b8c-a19c-4d30c47de36d")
+		)
+		(pin "2"
+			(uuid "606bf33d-6f4a-4f8b-8de2-5e6e5429dcd0")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 162.56 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c01e7b29-a2de-4ab0-9ace-a701928e6218")
+		(property "Reference" "R4"
+			(at 162.56 113.792 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ".1 R_SENSE"
+			(at 162.56 115.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 162.56 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CRM0805_1206_2010.pdf"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRM1206-FX-R100ELF"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 162.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3d6b4f70-154f-41e2-9f0b-8ea5ff7e1fc4")
+		)
+		(pin "1"
+			(uuid "252c57e9-fc8c-4978-a0ce-5f5831f49a0f")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -4316,7 +4706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 152.4 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4327,7 +4717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.inolux-corp.com/datasheet/SMDLED/Mono%20Color%20Top%20View/IN-S63AT%20Series_V1.1.pdf"
 			(at 152.4 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4339,6 +4729,28 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 152.4 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IN-S63AT5UW"
+			(at 152.4 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Inolux"
 			(at 152.4 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4377,7 +4789,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 87.63 0)
+		(at 116.84 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4386,9 +4798,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f68c5c93-9a59-4538-b837-679dbf959505")
-		(property "Reference" "#PWR03"
-			(at 172.72 93.98 0)
+		(uuid "dfad31e8-ec4d-4d15-8b86-909e79317dc5")
+		(property "Reference" "#PWR035"
+			(at 116.84 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4399,7 +4811,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 92.71 0)
+			(at 116.84 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4409,7 +4821,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 87.63 0)
+			(at 116.84 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,7 +4832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 87.63 0)
+			(at 116.84 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,7 +4843,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 172.72 87.63 0)
+			(at 116.84 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4442,20 +4854,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "19bc9f96-dfc4-4885-9e41-b01500671784")
+			(uuid "ca9aa32c-e92c-4d7b-b2b7-05a5b0b1cd75")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "#PWR03")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 148.59 35.56 90)
+		(lib_id "power:GND")
+		(at 168.91 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4463,10 +4875,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7f1c738-aed6-4ce7-99d9-c09d81fa971a")
-		(property "Reference" "C6"
-			(at 147.701 27.94 90)
+		(uuid "e355930b-90b2-478c-aefa-2decb836a829")
+		(property "Reference" "#PWR03"
+			(at 168.91 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4475,8 +4887,8 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
-			(at 147.701 30.48 90)
+		(property "Value" "GND"
+			(at 172.466 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,7 +4898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 34.5948 0)
+			(at 168.91 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +4909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 35.56 0)
+			(at 168.91 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4507,8 +4919,8 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 148.59 35.56 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4517,20 +4929,57 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "5c8030e8-8da8-470a-ae20-3f7f27c447ce")
 		)
 		(pin "1"
-			(uuid "31044673-967a-49aa-8bf3-f5d62dff77ab")
+			(uuid "f85566a7-bb79-4904-9eae-7e76210f9122")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/5226d950-7b1f-4450-83b0-37dfc0260d24"
-					(reference "C6")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(label "OA1"
+		(at 156.21 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0931f62-f2fd-4bdc-8947-00d2f15313e0")
+	)
+	(label "OA2"
+		(at 156.21 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06243327-2b23-4a04-9cd1-4b16fc6ff416")
+	)
+	(label "OB1"
+		(at 156.21 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07ad9229-b69e-43c8-86bf-5663c2e57da6")
+	)
+	(label "OB2"
+		(at 156.21 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84422e8c-27b7-4c6f-9cbc-a6b170b82487")
 	)
 )

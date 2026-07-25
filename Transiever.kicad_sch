@@ -268,6 +268,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS_Dual_AAC"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS_Dual_AAC"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional dual transient-voltage-suppression diode, center on pin 3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_0_0"
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_0_1"
+				(polyline
+					(pts
+						(xy -6.35 1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy -6.35 -1.27) (xy -6.35 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.35 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.27) (xy -3.81 1.27) (xy -3.81 -1.27) (xy -4.318 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 1.27) (xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.302 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 1.27) (xy 1.27 -1.27) (xy 1.27 1.27) (xy 6.35 -1.27) (xy 6.35 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "common"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ZLib:TCAN3414DDFR"
 			(pin_names
 				(offset 1.016)
@@ -1006,6 +1225,133 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 160.02 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee9bdf08-a4a0-436d-baad-3c9fc912dca7")
+	)
+	(junction
+		(at 160.02 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efd8081a-88af-4393-9b4c-62b68f8b9185")
 	)
 	(wire
 		(pts
@@ -1039,6 +1385,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 73.66) (xy 168.91 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3728b8f6-2e28-43de-a7a1-b73ec09f0ddc")
+	)
+	(wire
+		(pts
 			(xy 160.02 87.63) (xy 162.56 87.63)
 		)
 		(stroke
@@ -1049,7 +1405,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 77.47) (xy 160.02 80.01)
+			(xy 160.02 71.12) (xy 160.02 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1089,6 +1445,26 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 73.66) (xy 160.02 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7773ab8e-b34e-4a9e-98ca-c04bf0a49112")
+	)
+	(wire
+		(pts
+			(xy 152.4 88.9) (xy 160.02 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ec21dc2-42e9-4585-8a33-14fb7435577e")
+	)
+	(wire
+		(pts
 			(xy 147.32 85.09) (xy 147.32 82.55)
 		)
 		(stroke
@@ -1119,6 +1495,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 73.66) (xy 160.02 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ab2c91-6564-4d53-b4ef-eeca5d31b515")
+	)
+	(wire
+		(pts
 			(xy 147.32 110.49) (xy 147.32 107.95)
 		)
 		(stroke
@@ -1146,6 +1532,26 @@
 			(justify right bottom)
 		)
 		(uuid "590af204-4167-40b1-af35-cacbb8f26ae1")
+	)
+	(label "CANH"
+		(at 217.17 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "613f364a-f9ea-44be-94f1-735c9f77b02e")
+	)
+	(label "CANL"
+		(at 199.39 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "70d24bad-a4eb-482f-84a5-3671e3e42ec6")
 	)
 	(label "CANL"
 		(at 162.56 82.55 180)
@@ -1233,7 +1639,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 160.02 77.47 0)
+		(at 160.02 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1244,7 +1650,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e069f9c-a203-4297-a247-0c49cee7d108")
 		(property "Reference" "#PWR011"
-			(at 160.02 81.28 0)
+			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1255,7 +1661,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 160.02 72.39 0)
+			(at 160.02 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1671,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 77.47 0)
+			(at 160.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1276,7 +1682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 77.47 0)
+			(at 160.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1287,7 +1693,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 160.02 77.47 0)
+			(at 160.02 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1298,7 +1704,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "80fadf7d-1842-4b24-92a1-79a5d63e1f33")
+			(uuid "25f93e73-3720-46e3-96df-ac72f60efaa4")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1376,7 +1782,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b1c49b6-0215-4a2a-be37-b9714cb34f42")
+			(uuid "51fe8956-117b-4105-80db-07ff24d042bc")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1421,7 +1827,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Footprints:PHOENIX_01x04_Female"
+		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal"
 			(at 168.91 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1455,16 +1861,16 @@
 			)
 		)
 		(pin "2"
-			(uuid "1eeecee4-7024-4f67-8443-996b8783587a")
+			(uuid "7c8574b5-5034-421b-979c-bcb40c51b7b3")
 		)
 		(pin "3"
-			(uuid "a9b147a5-15fe-49f3-a58e-99944d05bd89")
+			(uuid "338ca2fc-adff-4be3-8ad4-9732c20e8024")
 		)
 		(pin "4"
-			(uuid "8d4e3eaa-975b-4334-ac86-9c0e4d79a87b")
+			(uuid "40db5f66-e627-4e7a-a3fb-9749f38e713a")
 		)
 		(pin "1"
-			(uuid "aaf4c710-8985-4bc8-b374-ad4bf92d5042")
+			(uuid "020624cd-7f67-4ba1-80c8-236042fba0ea")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1542,7 +1948,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "96c745a9-912f-4dd7-9fb0-60592d0962c3")
+			(uuid "61e27b67-ab41-48b0-9c58-5e6b156fd293")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1587,7 +1993,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Footprints:PHOENIX_01x04_Female"
+		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal"
 			(at 167.64 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1621,16 +2027,16 @@
 			)
 		)
 		(pin "2"
-			(uuid "81e81c56-30eb-4989-b708-8accf0998691")
+			(uuid "38ea65b2-5b66-4596-ba7b-9edfce3b50dd")
 		)
 		(pin "3"
-			(uuid "3846e1df-f7fd-42c5-ae7f-35df456dff97")
+			(uuid "77c7fc64-55bc-4de7-b439-e82465d75f9f")
 		)
 		(pin "4"
-			(uuid "26524156-5e19-42df-afd4-7ec301da7f0c")
+			(uuid "6f2f09ca-cda1-4cf2-9cbd-725f1b92ccf0")
 		)
 		(pin "1"
-			(uuid "50a96b08-ec2a-480f-853b-503295d2a573")
+			(uuid "872f0b8a-cfc2-4bb2-b93f-3cded7e5fc0d")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1685,7 +2091,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tcan3414.pdf"
 			(at 129.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1706,6 +2112,28 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "MPN" "TCAN3414DDFR"
+			(at 129.54 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 129.54 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "MF" "Texas Instruments"
@@ -1829,28 +2257,28 @@
 			)
 		)
 		(pin "2"
-			(uuid "1b667c59-b953-4431-a69d-9f3bbb11dfdb")
+			(uuid "0804ad9a-b38a-4c5f-8e9f-81baadf34854")
 		)
 		(pin "8"
-			(uuid "15a6da10-2fe0-43a9-926d-e88df9eaac37")
+			(uuid "86522fb0-3589-4185-a37c-780974180779")
 		)
 		(pin "3"
-			(uuid "3f376235-f524-479f-af63-95708adb7444")
+			(uuid "bb408d2f-c8c8-44e7-928b-1de4ebf68f98")
 		)
 		(pin "1"
-			(uuid "d13d3d08-2fd7-4af4-adcc-06fc75918a27")
+			(uuid "6db8615e-b0d3-41e0-8140-c1401d6e1918")
 		)
 		(pin "6"
-			(uuid "53e9c8fe-f685-4ee9-8130-80cc85df691b")
+			(uuid "c13c809f-57d8-4862-86cf-c9b5c471e46c")
 		)
 		(pin "7"
-			(uuid "ad70d4e2-a5af-4a4b-b85e-6e7d9b18e4fb")
+			(uuid "8fe73541-2e29-4e2e-b02f-153b467f8cd3")
 		)
 		(pin "4"
-			(uuid "19a8dc62-84e2-48d3-843a-9c1622dce96c")
+			(uuid "7e7e0cd8-6e54-4da9-8457-c88044968670")
 		)
 		(pin "5"
-			(uuid "eb32686d-3b89-4311-8a1c-1d214fb1ebb1")
+			(uuid "ba245213-d755-48bc-8fd6-48111b7f0af2")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -1928,7 +2356,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2aa53dd6-598e-4916-b2b7-0263b26020f4")
+			(uuid "0a5f6423-2872-47d8-9791-20e477d8345a")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -2006,7 +2434,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d52a01f8-1330-40af-8696-3bdbd1678f03")
+			(uuid "8280d29b-2a45-4710-ae75-e9410b1b2112")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
@@ -2084,12 +2512,351 @@
 			)
 		)
 		(pin "1"
-			(uuid "54c55824-5a7f-4240-871b-b02e2ca542b5")
+			(uuid "1f3c7a27-3cc7-4e62-924c-24bb5caa45ca")
 		)
 		(instances
 			(project "Stepper-Motor-Driver-CAN"
 				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/134fd57f-b306-42ed-b107-93ce185a0bb9/bc3039ea-68d6-456c-804a-ad047b02704e"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 168.91 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b766e995-9dbf-4a4b-9ec9-ebcafef959b8")
+		(property "Reference" "#FLG01"
+			(at 168.91 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 168.91 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 168.91 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a086fa3-5262-438b-a242-231ad5ca50a0")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/134fd57f-b306-42ed-b107-93ce185a0bb9/bc3039ea-68d6-456c-804a-ad047b02704e"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 152.4 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9f7cf33-a26c-4116-824f-a3d0e4b11394")
+		(property "Reference" "#FLG03"
+			(at 152.4 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 152.4 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 152.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6204267a-cdcb-48f8-8784-05ab9c88e2a0")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/134fd57f-b306-42ed-b107-93ce185a0bb9/bc3039ea-68d6-456c-804a-ad047b02704e"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS_Dual_AAC")
+		(at 208.28 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2b8e9b1-abb1-4929-a98c-0afbd7ea7426")
+		(property "Reference" "D5"
+			(at 208.28 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS_Dual_AAC"
+			(at 208.28 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf"
+			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional dual transient-voltage-suppression diode, center on pin 3"
+			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NUP2105LT1G"
+			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 208.28 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "52b5f99a-110b-43bf-b689-c0528065f669")
+		)
+		(pin "1"
+			(uuid "075ce438-1a78-4e13-bb77-aa09235c801f")
+		)
+		(pin "3"
+			(uuid "dff05994-08ec-48eb-b5a4-f4af1c75abeb")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/134fd57f-b306-42ed-b107-93ce185a0bb9/bc3039ea-68d6-456c-804a-ad047b02704e"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "faa542af-03cb-491b-b9a9-ebf48eedacc4")
+		(property "Reference" "#PWR034"
+			(at 208.28 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e77f50f9-35bf-41cf-96c1-510b92810df3")
+		)
+		(instances
+			(project "Stepper-Motor-Driver-CAN"
+				(path "/c0db866b-19a2-4fbe-8b8b-2da53b763c2d/134fd57f-b306-42ed-b107-93ce185a0bb9/bc3039ea-68d6-456c-804a-ad047b02704e"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
